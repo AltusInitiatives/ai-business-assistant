@@ -1,0 +1,7 @@
+[
+    {"id": "P001", "name": "AI Readiness Audit", "price": 1500, "duration": "3 days", "category": "consulting"},
+    {"id": "P002", "name": "Workflow Automation Package", "price": 5000, "duration": "2 weeks", "category": "implementation"},
+    {"id": "P003", "name": "AI Agent Implementation", "price": 12000, "duration": "4 weeks", "category": "implementation"},
+    {"id": "P004", "name": "Monthly Support Retainer", "price": 2000, "duration": "monthly", "category": "support"},
+    {"id": "P005", "name": "RAG Knowledge Base Setup", "price": 8000, "duration": "3 weeks", "category": "implementation"}
+]

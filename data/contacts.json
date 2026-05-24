@@ -1,0 +1,6 @@
+[
+    {"name": "Alice Johnson", "email": "alice@acme.com", "company": "Acme Corp", "role": "CEO", "priority": "high"},
+    {"name": "Bob Smith", "email": "bob@techstart.com", "company": "TechStart", "role": "CTO", "priority": "normal"},
+    {"name": "Carol White", "email": "carol@acme.com", "company": "Acme Corp", "role": "CFO", "priority": "high"},
+    {"name": "David Lee", "email": "david@buildco.com", "company": "BuildCo", "role": "Engineer", "priority": "normal"}
+]
